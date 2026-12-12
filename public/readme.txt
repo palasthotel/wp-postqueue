@@ -3,7 +3,7 @@ Contributors: palasthotel, edwardbock, janaeggebrecht
 Donate link: https://palasthotel.de/
 Tags: loop, order posts, queue, gutenberg, curated
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 3.0.0
 Requires PHP: 8.0
 License: GPL-3.0-or-later
